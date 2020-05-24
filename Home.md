@@ -1,1 +1,2 @@
-Welcome to the unity-programming-exercise-1st-term-2020 wiki!
+- 第１ターム
+ - [[1st-term-1st-week]] - Unity 上で C# を実行する・変数・型・式・演算子・制御構文・条件式・条件演算子
