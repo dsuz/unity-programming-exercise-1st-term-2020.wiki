@@ -32,6 +32,7 @@ Unity やプログラミングには、ルールがたくさんあります。�
 最初の目標は InOutController に書かれている内容を理解することです。
 
 # 何か動かしてみる
+[![](http://img.youtube.com/vi/OMnxmsSp_B0/0.jpg)](https://www.youtube.com/watch?v=OMnxmsSp_B0)
 
 Unity でのルールを知るために、以下をやりましょう。
 
