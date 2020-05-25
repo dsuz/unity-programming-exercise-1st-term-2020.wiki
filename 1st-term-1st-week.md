@@ -18,6 +18,7 @@ Unity やプログラミングには、ルールがたくさんあります。�
 - 条件演算子
 
 # 教材をセットアップする
+[![](http://img.youtube.com/vi/w2GuKcH2dLY/0.jpg)](https://www.youtube.com/watch?v=w2GuKcH2dLY)
 
 1. 新しいプロジェクトを作る（半角英数で名づける）
    - 2D/3D ではとりえあず 2D を選んでください
