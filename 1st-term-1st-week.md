@@ -18,7 +18,7 @@ Unity やプログラミングには、ルールがたくさんあります。�
 - 条件演算子
 
 # 教材をセットアップする
-[![](http://img.youtube.com/vi/w2GuKcH2dLY/0.jpg)](https://www.youtube.com/watch?v=w2GuKcH2dLY)
+まずは以下の手順で学習用の教材を準備します。[解説動画（Ctrl+クリックで別タブで開きます）](https://www.youtube.com/watch?v=w2GuKcH2dLY)
 
 1. 新しいプロジェクトを作る（半角英数で名づける）
    - 2D/3D ではとりえあず 2D を選んでください
@@ -32,9 +32,7 @@ Unity やプログラミングには、ルールがたくさんあります。�
 最初の目標は InOutController に書かれている内容を理解することです。
 
 # 何か動かしてみる
-[![](http://img.youtube.com/vi/OMnxmsSp_B0/0.jpg)](https://www.youtube.com/watch?v=OMnxmsSp_B0)
-
-Unity でのルールを知るために、以下をやりましょう。
+Unity で「プログラムを動かすためのルール」を学んでいきます。まずはルール通りの手順をやってみましょう。[解説動画（Ctrl+クリックで別タブで開きます）](https://www.youtube.com/watch?v=OMnxmsSp_B0)
 
 1. <u>新しくスクリプトアセットを作り</u>、名前を付ける（半角英数で）
 2. <u>シーンに GameObject を作り</u>、<u>スクリプトアセットを追加（アタッチ）する</u>
