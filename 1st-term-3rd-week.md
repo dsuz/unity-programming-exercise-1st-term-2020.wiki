@@ -109,7 +109,7 @@ GetComponent() 関数を使うと「指定したコンポーネントを取得�
 
 GetComponent() を使ってコンポーネントを取得し、関数やプロパティを使ってコンポーネントを操作することができる。次のようなイメージである。
 
-![](https://user-images.githubusercontent.com/4126881/85225384-c28ecd80-b40b-11ea-8735-941c6f8d7f86.png)
+![](https://user-images.githubusercontent.com/4126881/85228890-4606e980-b421-11ea-9a31-f07a9856435d.png)
 
 今回は「同じ GameObject にアタッチされているコンポーネントを操作する」ことをしたが、「別の GameObject にアタッチされているコンポーネント」を取得し、操作することもできる。それは次週以降に扱う。
 
