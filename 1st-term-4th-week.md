@@ -68,21 +68,24 @@ ConditionController の 40, 41 行目にコメントとして課題が書かれ�
 
 # 配列に対する繰り返し処理
 
-
+# 変数のスコープ
 
 # 参考資料
 
 今回の内容は、以下の資料では下記の部分に相当する。
 
 - 条件分岐 (if)
-  - 独習 C# - 第4章: 4.1
   - Unity の教科書 - Chapter2: 2-5-1 ~ 2-5-3
+  - 独習 C# - 第4章: 4.1
   - [ドットインストール C# 入門](https://dotinstall.com/lessons/basic_csharp) - #08
 - 繰り返し処理 (for 等)
-  - 独習 C# - 第4章: 4.2, 4.3
   - Unity の教科書 - Chapter2: 2-5-5
+  - 独習 C# - 第4章: 4.2, 4.3
   - [ドットインストール C# 入門](https://dotinstall.com/lessons/basic_csharp) - #11
 - 配列
-  - 独習 C# - 第2章: 2.5.3
   - Unity の教科書 - Chapter2: 2-6
+  - 独習 C# - 第2章: 2.5.3
   - [ドットインストール C# 入門](https://dotinstall.com/lessons/basic_csharp) - #12
+- 変数のスコープ
+  - Unity の教科書 - Chapter2: 2-5-4
+  - 独習 C# - 第7章: 7.3.8
