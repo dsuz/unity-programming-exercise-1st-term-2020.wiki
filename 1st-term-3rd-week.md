@@ -67,7 +67,7 @@
 
 `object.property`
 
-のように書かれる。具体例としては WarpController コンポーネントのコメントを参照せよ。
+のように書かれる。具体例としては [WarpController コンポーネント](https://github.com/dsuz/unity-programming-exercise-1st-term-2020/blob/master/Assets/1-InputAndOutput/WarpController.cs)のコメントを参照せよ。
 
 プロパティに値を代入することで、そのオブジェクト（にアタッチされているコンポーネント）の設定値を変えることができる。また、プロパティを参照することで、現在の設定値を取得することができる。
 
@@ -77,7 +77,7 @@
 
 「メソッド」と「関数」は C# においては同じ意味である。（プログラミング言語によっては違う意味であることもある）
 
-関数は<u>「オブジェクト（コンポーネント）の機能を呼び出す」</u>ことができる。例えば Transform クラス（コンポーネント）には Rotate() という「回転させる」という関数がある。具体的な呼び方については SpinController コンポーネントのコメントを参照せよ。
+関数は<u>「オブジェクト（コンポーネント）の機能を呼び出す」</u>ことができる。例えば Transform クラス（コンポーネント）には Rotate() という「回転させる」という関数がある。具体的な呼び方については [SpinController コンポーネント](https://github.com/dsuz/unity-programming-exercise-1st-term-2020/blob/master/Assets/1-InputAndOutput/SpinController.cs)のコメントを参照せよ。
 
 関数は、
 
@@ -91,7 +91,7 @@
 
 ## 関数の引数と戻り値
 
-関数には「引数（パラメータ）」を与えると一定の処理をしたり、計算をして結果を返したりしてくれる。この返してくれる結果を「戻り値 (return value)」という。例は ReturnValueController コンポーネントとそのコメントを参照せよ。
+関数には「引数（パラメータ）」を与えると一定の処理をしたり、計算をして結果を返したりしてくれる。この返してくれる結果を「戻り値 (return value)」という。例は [ReturnValueController コンポーネント](https://github.com/dsuz/unity-programming-exercise-1st-term-2020/blob/master/Assets/1-InputAndOutput/ReturnValueController.cs)とそのコメントを参照せよ。
 
 なお、void というのは「戻り値を返さない」関数であることを表す。
 
@@ -101,7 +101,7 @@ GetComponent() 関数を使うと「指定したコンポーネントを取得�
 
 `this.gameObject.GetComponent<コンポーネント名>();`
 
-このように書くと、「この C# スクリプト コンポーネントがアタッチされている GameObject にアタッチされている指定されたコンポーネント」を戻り値として返す。コンポーネントをオブジェクト変数として取得すると、それに対してプロパティを操作して設定を変更したり、関数を呼んで何か機能を呼び出したりできる。具体的な例は AddForceController コンポーネントとそのコメントを参照せよ。
+このように書くと、「この C# スクリプト コンポーネントがアタッチされている GameObject にアタッチされている指定されたコンポーネント」を戻り値として返す。コンポーネントをオブジェクト変数として取得すると、それに対してプロパティを操作して設定を変更したり、関数を呼んで何か機能を呼び出したりできる。具体的な例は [AddForceController コンポーネント](https://github.com/dsuz/unity-programming-exercise-1st-term-2020/blob/master/Assets/1-InputAndOutput/AddForceController.cs)とそのコメントを参照せよ。
 
 ちなみに "this.gameObject" で「この C# スクリプト コンポーネントがアタッチされている GameObject」という意味になる。
 
