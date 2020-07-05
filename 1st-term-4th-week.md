@@ -62,13 +62,48 @@
 
 ConditionController の 40, 41 行目にコメントとして課題が書かれている。これに回答せよ。
 
-# 繰り返し処理
+# 入力の受け取り方
 
-# 配列
+シーン "InputAndOutput" の Input オブジェクトにアタッチされている KeyboardInput Controller, MouseInputController にキーボード・マウスの入力検出処理が書いてあるので、それを参考にすること。
 
-# 配列に対する繰り返し処理
+Update() 内で以下の関数・プロパティを使うことで「入力」を検出することができる。最初はキーボードの入力を検出する GetKey 系を使い、マウスを使いたい時はマウス入力系を使う。しかし慣れたらすぐに Input Manager 系を学んで使った方がよい。
 
-# 変数のスコープ
+- GetKey 系（キーボードの入力を検出する）
+  - Input.GetKey() - キーが押されていたら true, そうでない時は false を返す
+  - Input.GetKeyDown() - キーが離されている状態から押された時に true を返す
+  - Input.GetKeyUp() - キーが押されている状態から離された時に true を返す
+- マウス入力系（マウスのクリックを検出したり、マウスの位置を取得する）
+  - Input.GetMouseButton() - マウスのボタンが押されていたら true, そうでない時は false を返す
+  - Input.GetMouseButtonDown() - マウスのボタンが離されている状態から押された時に true を返す
+  - Input.GetMouseButtonUp() - マウスのボタンが押されている状態から離された時に true を返す
+  - Input.mousePosition
+- Input Manager 系（Input Manager を経由した、キーボード・マウス・ジョイスティック共通の入力を検出する
+  - Input.GetAxis() - 入力方向を指定して入力値を取得する
+  - Input.GetAxisRaw() - 入力方向を指定して入力値を取得する
+  - Input.GetButton() - ボタンが押されていたら true, そうでない時は false を返す
+  - Input.GetButtonDown() - ボタンが離されている状態から押された時に true を返す
+  - Input.GetButtonUp() - キーが押されている状態から離された時に true を返す
+- Touch 系（スマホなどタッチスクリーンのタッチ入力を検出する）
+  - Input.touches
+  - Input.GetTouch()
+
+Touch 系は必要になるまではとりあえず扱わない。Input Manager 系はすぐに扱うので、キーボード・マウス入力の検出に慣れておくこと。
+
+# 変数のスコープとアクセス修飾子
+
+シーン "InputAndOutput" の Input オブジェクトにアタッチされている ScopeController にスコープとアクセス修飾子の使用例が書いてあるので、それを参考にすること。
+
+以下の言葉を覚えておくこと。
+
+- メンバ変数（フィールド）
+- ローカル変数
+- スコープ（変数のスコープつまり変数の有効範囲）
+
+また、以下のパターンを覚えておくこと。
+
+![](https://user-images.githubusercontent.com/4126881/86537427-fa2c6800-bf29-11ea-80c4-94dd1c71d143.png)
+
+アクセス修飾子はメンバ変数宣言（と関数の定義）の前に public もしくは private とつける。public の場合は外部からのアクセスが可能になる。現時点での外部からのアクセスとしては、Inspector からの読み書きができるようになる。private の場合は外部からのアクセスはできない。なお、アクセス修飾子を省略した場合は private になる。
 
 # 参考資料
 
@@ -77,15 +112,16 @@ ConditionController の 40, 41 行目にコメントとして課題が書かれ�
 - 条件分岐 (if)
   - Unity の教科書 - Chapter2: 2-5-1 ~ 2-5-3
   - 独習 C# - 第4章: 4.1
-  - [ドットインストール C# 入門](https://dotinstall.com/lessons/basic_csharp) - #08
-- 繰り返し処理 (for 等)
-  - Unity の教科書 - Chapter2: 2-5-5
-  - 独習 C# - 第4章: 4.2, 4.3
-  - [ドットインストール C# 入門](https://dotinstall.com/lessons/basic_csharp) - #11
-- 配列
-  - Unity の教科書 - Chapter2: 2-6
-  - 独習 C# - 第2章: 2.5.3
-  - [ドットインストール C# 入門](https://dotinstall.com/lessons/basic_csharp) - #12
+  - [paizaラーニング C# 入門編](https://paiza.jp/works/cs/primer) - #2
+- メンバ変数（フィールド）
+  - Unity の教科書 - Chapter2: 2-8-1
+  - 独習 C# - 第7章: 7.2
+  - [paizaラーニング C# 入門編](https://paiza.jp/works/cs/primer) - #9 - 09
 - 変数のスコープ
   - Unity の教科書 - Chapter2: 2-5-4
   - 独習 C# - 第7章: 7.3.8
+  - [paizaラーニング C# 入門編](https://paiza.jp/works/cs/primer) - #6
+- アクセス修飾子
+  - Unity の教科書 - Chapter2: 2-8-4
+  - 独習 C# - 7.1, 8.1
+  - [paizaラーニング C# 入門編](https://paiza.jp/works/cs/primer) - #7
