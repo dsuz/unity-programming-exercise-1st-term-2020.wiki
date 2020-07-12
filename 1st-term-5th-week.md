@@ -104,9 +104,11 @@ int 型の変数 b に対して、以下の４つの分類から該当するも�
 
 - 繰り返し処理 (for 等)
   - Unity の教科書 - Chapter2: 2-5-5
-  - 独習 C# - 第4章: 4.2, 4.3
+  - スラスラ読める Unity C#ふりがなプログラミング - Chapter 3
   - [paizaラーニング C# 入門編](https://paiza.jp/works/cs/primer) - #3
+  - 独習 C# - 第4章: 4.2, 4.3
 - 配列
   - Unity の教科書 - Chapter2: 2-6
-  - 独習 C# - 第2章: 2.5.3
+  - スラスラ読める Unity C#ふりがなプログラミング - Chapter 3 - 06
   - [paizaラーニング C# 入門編](https://paiza.jp/works/cs/primer) - #4
+  - 独習 C# - 第2章: 2.5.3
