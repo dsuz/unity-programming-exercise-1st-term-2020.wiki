@@ -6,3 +6,4 @@
    - [[1st-term-5th-week]] - 配列、制御構文（繰り返し処理）
    - [[1st-term-6th-week]] - 演習
 
+[第２ターム](https://github.com/dsuz/unity-programming-exercise-2nd-term-2020/wiki)に続く
